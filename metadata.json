@@ -1,0 +1,46 @@
+{
+  "id": "funicular-structural-mechanics",
+  "title": "Funicular",
+  "subtitle": "Interactive Structural Mechanics",
+  "version": "1.0.0",
+  "release_date": "2026-12",
+  "author": {
+    "name": "Guilherme Menezes Pereira",
+    "affiliations": [
+      "Universidade FUMEC (Civil Engineering)",
+      "COTEMIG (Information Technology)"
+    ]
+  },
+  "category": [
+    "Civil Engineering",
+    "Structural Mechanics",
+    "Computational Physics",
+    "Educational Software"
+  ],
+  "languages": [
+    "pt-BR",
+    "en-US"
+  ],
+  "stack": [
+    "HTML5",
+    "CSS3",
+    "JavaScript ES6",
+    "SVG",
+    "KaTeX"
+  ],
+  "architecture": "Single-file standalone client-side web application",
+  "solver": "2D Direct Stiffness Method (Euler-Bernoulli beam & truss elements)",
+  "validation": {
+    "automated_checks": 44,
+    "scope": "Analytical benchmarks, rigid-body invariance, superposition, cross-section formulas, instability detection"
+  },
+  "exports": [
+    "JSON",
+    "SVG",
+    "CSV",
+    "A4 Print/PDF Report",
+    "URL Hash Sharing"
+  ],
+  "license": "MIT",
+  "disclaimer": "Independent educational and experimental project. Not certified for professional structural design."
+}

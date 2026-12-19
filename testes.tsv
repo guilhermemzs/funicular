@@ -1,0 +1,44 @@
+T01	SS Beam Central Load: Ry1 = P/2	10.0000	10.0000	0.00e+0	0.0000%	1e-4	PASS
+T02	SS Beam Central Load: Ry2 = P/2	10.0000	10.0000	0.00e+0	0.0000%	1e-4	PASS
+T03	SS Beam Central Load: |Vmax| = P/2	10.0000	10.0000	0.00e+0	0.0000%	1e-4	PASS
+T04	SS Beam Central Load: Mmax = PL/4	30.0000	30.0000	0.00e+0	0.0000%	1e-4	PASS
+T05	SS Beam Central Load: d_mid = PL³/(48EI) [mm]	5.3571	5.3571	0.00e+0	0.0000%	1e-3	PASS
+T06	SS Beam Eccentric Load: Ry1 = Pb/L	18.0000	18.0000	0.00e+0	0.0000%	1e-4	PASS
+T07	SS Beam Eccentric Load: Ry2 = Pa/L	6.0000	6.0000	0.00e+0	0.0000%	1e-4	PASS
+T08	SS Beam Eccentric Load: Mmax = Pab/L	36.0000	36.0000	0.00e+0	0.0000%	1e-4	PASS
+T09	SS Beam UDL: Ry1 = qL/2	30.0000	30.0000	0.00e+0	0.0000%	1e-4	PASS
+T10	SS Beam UDL: Mmax = qL²/8	45.0000	45.0000	0.00e+0	0.0000%	1e-4	PASS
+T11	SS Beam UDL: d_mid = 5qL⁴/(384EI) [mm]	10.0446	10.0446	1.78e-15	0.0000%	1e-3	PASS
+T12	SS Beam End Moment: |Ry1| = M0/L	3.0000	3.0000	0.00e+0	0.0000%	1e-4	PASS
+T13	SS Beam End Moment: |Ry2| = M0/L	3.0000	3.0000	0.00e+0	0.0000%	1e-4	PASS
+T14	Cantilever Tip Load: Ry1 = P	15.0000	15.0000	7.11e-15	0.0000%	1e-4	PASS
+T15	Cantilever Tip Load: |Mz1| = PL	60.0000	60.0000	1.42e-14	0.0000%	1e-4	PASS
+T16	Cantilever Tip Load: d_tip = PL³/(3EI) [mm]	19.0476	19.0476	0.00e+0	0.0000%	1e-3	PASS
+T17	Cantilever Tip Load: |theta_tip| = PL²/(2EI) [rad]	0.0071	0.0071	0.00e+0	0.0000%	1e-6	PASS
+T18	Cantilever UDL: Ry1 = qL	48.0000	48.0000	0.00e+0	0.0000%	1e-4	PASS
+T19	Cantilever UDL: |Mz1| = qL²/2	96.0000	96.0000	0.00e+0	0.0000%	1e-4	PASS
+T20	Cantilever UDL: d_tip = qL⁴/(8EI) [mm]	22.8571	22.8571	0.00e+0	0.0000%	1e-3	PASS
+T21	Cantilever Tip Moment: |Mz1| = M0	20.0000	20.0000	7.11e-15	0.0000%	1e-4	PASS
+T22	Cantilever Tip Moment: d_tip = M0*L²/(2EI) [mm]	9.5238	9.5238	1.78e-15	0.0000%	1e-3	PASS
+T23	Fixed-Fixed Central Load: |M_end| = PL/8	24.0000	24.0000	0.00e+0	0.0000%	1e-4	PASS
+T24	Fixed-Fixed Central Load: M_mid = PL/8	24.0000	24.0000	0.00e+0	0.0000%	1e-4	PASS
+T25	Fixed-Fixed Central Load: d_mid = PL³/(192EI) [mm]	2.1429	2.1429	0.00e+0	0.0000%	1e-3	PASS
+T26	Fixed-Fixed UDL: |M_end| = qL²/12	36.0000	36.0000	0.00e+0	0.0000%	1e-4	PASS
+T27	Fixed-Fixed UDL: M_mid = qL²/24	18.0000	18.0000	0.00e+0	0.0000%	1e-4	PASS
+T28	Fixed-Fixed UDL: d_mid = qL⁴/(384EI) [mm]	2.4107	2.4107	0.00e+0	0.0000%	1e-3	PASS
+T29	2-Span Continuous UDL: R_ext = 3qL/8	30.0000	30.0000	0.00e+0	0.0000%	1e-4	PASS
+T30	2-Span Continuous UDL: R_int = 5qL/4	100.0000	100.0000	0.00e+0	0.0000%	1e-4	PASS
+T31	2-Span Continuous UDL: |M_int| = qL²/8	50.0000	50.0000	0.00e+0	0.0000%	1e-4	PASS
+T32	Triangular Truss: N_base = P/(2 tan 45°)	10.0000	10.0000	1.78e-15	0.0000%	1e-4	PASS
+T33	Triangular Truss: N_diag = -P/(2 sin 45°)	-14.1421	-14.1421	0.00e+0	0.0000%	1e-4	PASS
+T34	Warren Truss: Global Ry Symmetry (n1 == n4)	30.0000	30.0000	0.00e+0	0.0000%	1e-4	PASS
+T35	Portal Frame: Global Horizontal Equilibrium (Rx1+Rx4 = -12)	-12.0000	-12.0000	2.84e-14	0.0000%	1e-4	PASS
+T36	Rigid-Body Rotation 30°: Invariant |M_fixed| = PL	60.0000	60.0000	2.27e-13	0.0000%	1e-4	PASS
+T37	Linear Superposition: M_mid(P+q) = M_mid(P) + M_mid(q)	75.0000	75.0000	0.00e+0	0.0000%	1e-4	PASS
+T38	Cross-Section Rect 100x200: Ix = bh³/12 [mm⁴]	66666666.6667	66666666.6667	0.00e+0	0.0000%	1e-2	PASS
+T39	Cross-Section Circle D100: Ix = πD⁴/64 [mm⁴]	4908738.5212	4908738.5212	0.00e+0	0.0000%	1e-2	PASS
+T40	Cross-Section Tube D100 t10: Area [mm²]	2827.4334	2827.4334	0.00e+0	0.0000%	1e-2	PASS
+T41	Cross-Section T-Beam: Centroid yc [mm]	142.6316	142.6316	0.00e+0	0.0000%	1e-3	PASS
+T42	Instability Detection: Two Rollers Mechanism	Rejected	Rejected	0.00e+0	-	-	PASS
+T43	Zero-Length Member Detection	Rejected	Rejected	0.00e+0	-	-	PASS
+T44	Global Equilibrium Residual (Portal Frame < 1e-3)	OK	OK	0.00e+0	-	-	PASS
