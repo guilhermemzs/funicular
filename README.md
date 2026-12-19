@@ -7,6 +7,8 @@ Technical Diploma in Information Technology, COTEMIG (Brazil)
 
 ---
 
+[Open Funicular](https://funicular-xi.vercel.app/) · [Portfólio em português](https://guilhermemenezespereira.com/projetos/funicular/) · [English portfolio](https://guilhermemenezespereira.com/en/projects/funicular/)
+
 ## Overview
 
 **Funicular** is an interactive virtual laboratory for structural mechanics, applied physics, and computational experimentation. Built as a standalone, client-side web application (`index.html`), it transforms classical structural analysis concepts into real-time visual and mathematical experiments.
