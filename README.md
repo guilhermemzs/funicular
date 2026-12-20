@@ -7,7 +7,7 @@ Technical Diploma in Information Technology, COTEMIG (Brazil)
 
 ---
 
-[Open Funicular](https://funicular-xi.vercel.app/) · [Portfólio em português](https://guilhermemenezespereira.com/projetos/funicular/) · [English portfolio](https://guilhermemenezespereira.com/en/projects/funicular/)
+[Open Funicular](https://funicular-xi.vercel.app/)
 
 ## Overview
 
